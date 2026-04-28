@@ -33,6 +33,7 @@ types = [
     "SECItem",
     "SECItemArray",
     "SECItemStr",
+    "SECItemType",
     "SECStatus",
 ]
 functions = [
